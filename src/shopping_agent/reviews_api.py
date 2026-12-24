@@ -59,11 +59,11 @@ def get_ratings_for_products(product_ids: list[int]) -> list[dict]:
 
 if __name__ == "__main__":
     # Single product
-    # result = get_product_rating(1)
-    # print("Single product rating:")
-    # print(
-    #     f"  Product {result['product_id']}: {result['average_rating']} stars ({result['review_count']} reviews)"
-    # )
+    result = get_product_rating(1)
+    print("Single product rating:")
+    print(
+        f"  Product {result['product_id']}: {result['average_rating']} stars ({result['review_count']} reviews)"
+    )
 
     # Multiple products
     print("\nBatch ratings:")

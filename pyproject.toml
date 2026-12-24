@@ -7,7 +7,13 @@ authors = [
     { name = "Denis Kusmahendra", email = "deniskusmahendra@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-core>=1.9.6",
+    "langchain-groq>=1.2.1",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.69.0",
+]
 
 [project.scripts]
 shopping-agent = "shopping_agent:main"
